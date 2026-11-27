@@ -10,3 +10,6 @@ Implement `starter.py` before studying `solution.py`. Run `python test_solution.
 Add jitter, deadlines and Retry-After handling.
 
 Explain time and space complexity, failure behavior, and what would change in production. Timebox: 45–60 minutes.
+
+## Additional Material 
+For readers looking for additional AI engineering interview material, see the AI Engineer Interview Playbook : https://tobiweissmann.gumroad.com/l/dhzzi
